@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Matthias Rota, Informatics at USI Lugano. I build tools for searching and learning, and I like leading the teams that build them."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline of my projects 2022 to 2026 across research, USI group projects, work experience and own projects. Team lead on Battleship, Journey Ahead and SAT Sudoku."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline of 18 projects from 2022 to 2026 across research, USI group projects, USI coursework, work experience and own projects. Team lead on Battleship, Journey Ahead and SAT Sudoku."></picture>
 
 ### Research
 
