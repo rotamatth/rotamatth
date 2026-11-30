@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Matthias Rota, Informatics at USI Lugano. I build tools for searching and learning, and I like leading the teams that build them."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline of 18 projects from 2022 to 2026 across research, USI group projects, USI coursework, work experience and own projects. Team lead on Battleship, Journey Ahead and SAT Sudoku."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline of 19 projects from 2022 to 2026 across research, USI group projects, USI coursework, work experience and own projects. Team lead on Battleship, Journey Ahead and SAT Sudoku."></picture>
 
 ### Research
 
@@ -41,6 +41,7 @@
 | 2024–25 | Experimentation & Evaluation | Two controlled experiments: sorting performance, and camelCase vs kebab-case with 40 participants | [usi-experimentation-evaluation](https://github.com/rotamatth/usi-experimentation-evaluation) |
 | 2024–25 | Information Retrieval | PhdSearchEngine: Solr search engine with scrapers and recommendations | [PhdSearchEngine](https://github.com/rotamatth/PhdSearchEngine) |
 | 2024–25 | Operating Systems | PintOS kernel: timer, schedulers, user programs, system calls | private |
+| 2024–25 | Probability & Statistics | 4 projects: small-world networks, Markov chains, linear and logistic regression | private |
 | 2025–26 | Software Atelier 5 | Stage at Cybertel, backend developer | [Cybertel backend](https://github.com/rotamatth/Cybertel-FieldProject2025-Backend) |
 | 2025–26 | User Experience Design | Journey Ahead, team lead | [usi-ux-design](https://github.com/rotamatth/usi-ux-design) |
 | 2025–26 | Systems Programming | Interpreter in C for a small virtual machine, passes the full test suite | private |
