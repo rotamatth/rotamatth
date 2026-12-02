@@ -11,6 +11,8 @@ from collections import defaultdict
 from xml.sax.saxutils import escape as esc
 
 LOGIN = os.environ.get("LOGIN", "rotamatth")
+# Languages that only come from bundled third-party files (pdf.js translations in the SA4 frontend).
+EXCLUDE = {"Fluent"}
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 THEMES = {
     "dark": dict(surface="#161b22", border="#30363d", text="#e6edf3", muted="#8b949e", faint="#21262d", accent="#58a6ff"),
@@ -40,6 +42,8 @@ def render(t, u):
         if repo["name"].lower() == LOGIN.lower():
             continue
         for e in repo["languages"]["edges"]:
+            if e["node"]["name"] in EXCLUDE:
+                continue
             langs[e["node"]["name"]] += e["size"]
             colors[e["node"]["name"]] = e["node"]["color"] or t["muted"]
     top = sorted(langs.items(), key=lambda kv: -kv[1])[:7]

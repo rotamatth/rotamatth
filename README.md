@@ -115,7 +115,7 @@
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech I build with: Python, Java, JavaScript, C, Spring Boot, Flask, FastAPI, Vue, Node.js, Docker, MySQL, MongoDB, Vertex AI, Solr, Figma, Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech I have used in my projects and coursework. Languages: Python, Java, JavaScript, C, C++, SQL, Racket, Bash, HTML/CSS. Backend: Spring Boot, Flask, FastAPI, Node.js, Express, Socket.IO, Swagger / OpenAPI. Frontend &amp; mobile: Vue 3, Pinia, Vite, Chart.js, EJS, Ionic, Android Studio. Search &amp; data: Solr, Vertex AI Search, PyTerrier, MongoDB, MySQL, BeautifulSoup, Selenium. Auth: Keycloak, SWITCH edu-ID, OAuth 2 / JWT, Spring Security. AI &amp; data: Spring AI + Ollama, Gemini, Whisper, Praat, Z3, pandas, NumPy, scikit-learn, statsmodels, NetworkX, matplotlib / seaborn, Jupyter. DevOps: Git, GitHub, GitLab CI, GitHub Actions, Docker, Fly.io, Vagrant, VirtualBox, Linux / Ubuntu, Gradle, SonarQube, MQTT. Testing &amp; APIs: Postman, pytest, JUnit 5, Mockito, Playwright. Tools &amp; design: IntelliJ IDEA, VS Code, Figma, Miro, LaTeX."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub stats: languages in my public repos and contributions over the last 12 months"></picture>
 
